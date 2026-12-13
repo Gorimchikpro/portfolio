@@ -50,6 +50,5 @@ const old=()=>{const a=document.createElement('textarea');a.value=t;document.bod
 navigator.clipboard?navigator.clipboard.writeText(t).then(done,old):old()});
 document.querySelectorAll('input[type=checkbox]').forEach(c=>{c.checked=localStorage[c.id]==='1';c.onchange=()=>localStorage[c.id]=c.checked?'1':''});
 const nick=document.getElementById('nick'),put=()=>{const v=nick.value.trim().replace(/^(https?:\/\/)?(t\.me\/|@)/,'');localStorage.nick=v;
-document.querySelectorAll('.nk').forEach(e=>e.textContent=v?'
-Телеграм: t.me/'+v:'')};
+document.querySelectorAll('.nk').forEach(e=>e.textContent=v?'\nТелеграм: t.me/'+v:'')};
 nick.value=localStorage.nick||'';nick.oninput=put;put();</script></html>
